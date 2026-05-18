@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Elon Observatory · 马斯克观测站" }],
     title: "Elon Observatory · 马斯克观测站",
     description:
       "A civilization control panel: live-feel intelligence dashboard analyzing the highest-leverage individual feed in the post-broadcast era.",
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Elon Observatory · 马斯克观测站",
     description: "A civilization control panel for the post-broadcast era.",
