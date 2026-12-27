@@ -194,7 +194,7 @@ export default function Home() {
         </h2>
         <p className="mt-2 max-w-3xl text-[13.5px] text-ink-dim leading-relaxed">
           {bi(
-            "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 87-tool Sovereign AI Hub ($59 vs $1,815 — save $1,756 across 81 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
+            "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 87-tool Sovereign AI Hub ($59 vs $1,815 — save $1,756 across 85 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
             "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 87 工具 Sovereign AI 85件套源码 ($59 对比单买 $1,815 立省 $1,756) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
             lang,
           )}
