@@ -194,26 +194,26 @@ export default function Home() {
         </h2>
         <p className="mt-2 max-w-3xl text-[13.5px] text-ink-dim leading-relaxed">
           {bi(
-            "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 87-tool Sovereign AI Hub ($59 vs $1,815 — save $1,756 across 85 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
-            "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 87 工具 Sovereign AI 85件套源码 ($59 对比单买 $1,815 立省 $1,756) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。",
+            "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 200+ tests we shipped the $9 Top-5 Starter Pack ($95 value — save $86) and 108-tool Sovereign AI Hub ($59 vs $2,214 — save $2,155 across 106 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout.",
+            "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 200+ 轮真实环境验证，第 1 步先选 $9 核心 5 件套 Starter Pack（省 $86），或直接解锁 108 工具 Sovereign AI All-106-Kit（$59 对比 $2,214 立省 $2,155）与《现实主权》典藏版 ($29/¥99)，0 抽成秒发。",
             lang,
           )}
         </p>
         <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
           <a
-            href="https://psyverse.fun/pay?src=elon-observatory&sku=master#checkout"
+            href="https://sovereign-ai.psyverse.fun/?src=elon-observatory&tier=starter#bundle-checkout"
             target="_blank"
             rel="noopener noreferrer"
             className="block rounded border border-signal-cyan/40 bg-bg/60 p-4 hover:border-signal-cyan transition"
           >
             <div className="font-mono text-[10px] uppercase tracking-widest text-signal-cyan">
-              {bi("FLAGSHIP TREATISE · $29 / ¥99", "旗舰著作 · ¥99 / $29", lang)}
+              {bi("STARTER PACK · $9 VS $95 (SAVE $86)", "核心 5 件套 · $9 对比 $95（省 $86）", lang)}
             </div>
             <div className="mt-1 h-display text-lg">
-              {bi("Reality Sovereignty Digital Edition", "《现实主权》18万字五卷本数字自贩机", lang)} →
+              {bi("$9 Top-5 Starter Pack (ZIP)", "Sovereign AI 核心 5 件套 ($9)", lang)} →
             </div>
             <p className="mt-1 text-xs text-ink-dim">
-              {bi("94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.", "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。", lang)}
+              {bi("CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard MIT kits with instant 5-chain USDC/USDT or PayPal.", "含 CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard，5 链 USDC/USDT、PayPal 与微信 ¥65 秒发。", lang)}
             </p>
           </a>
           <a
@@ -223,19 +223,22 @@ export default function Home() {
             className="block rounded border border-bg-line bg-bg/60 p-4 hover:border-signal-cyan transition"
           >
             <div className="font-mono text-[10px] uppercase tracking-widest text-signal-cyan">
-              {bi("PRODUCTION BUNDLE · $59 VS $1,815", "生产源码合辑 · $59 对比 $1,815", lang)}
+              {bi("FULL BUNDLE · $59 VS $2,214 (SAVE $2,155)", "全栈源码合辑 · $59 对比 $2,214（省 $2,155）", lang)}
             </div>
             <div className="mt-1 h-display text-lg">
-              {bi("Sovereign AI Hub (87 Tools · 85 Kits)", "Sovereign AI Hub（87 工具 · 85 源码包）", lang)} →
+              {bi("Sovereign AI Hub (108 Tools · 106 Kits)", "Sovereign AI Hub（108 工具 · 106 源码包）", lang)} →
             </div>
             <p className="mt-1 text-xs text-ink-dim">
-              {bi("87 live Base USDC x402 APIs & MCP endpoints plus 85 self-hosted kits.", "87 款在线 Base USDC x402 API & MCP 端点 + 85 套自托管源码包。", lang)}
+              {bi("108 live Base USDC x402 APIs & MCP endpoints plus 106 self-hosted kits.", "108 款在线 Base USDC x402 API & MCP 端点 + 106 套自托管源码包。", lang)}
             </p>
           </a>
         </div>
         <div className="mt-4 flex flex-wrap gap-5 font-mono text-[11px] text-ink-mute">
+          <a href="https://psyverse.fun/pay?src=elon-observatory&sku=master#checkout" target="_blank" rel="noopener noreferrer" className="hover:text-signal-cyan">
+            {bi("Reality Sovereignty ($29/$49) ↗", "《现实主权》数字自贩机 (¥99/¥199) ↗", lang)}
+          </a>
           <a href="https://sovereign-ai.psyverse.fun/?src=elon-observatory" target="_blank" rel="noopener noreferrer" className="hover:text-signal-cyan">
-            {bi("Sovereign AI Hub (87 APIs) ↗", "Sovereign AI Hub（87 工具）↗", lang)}
+            {bi("Sovereign AI Hub (108 APIs) ↗", "Sovereign AI Hub（108 工具）↗", lang)}
           </a>
           <a href="https://ai-for-money.psyverse.fun/?src=elon-observatory" target="_blank" rel="noopener noreferrer" className="hover:text-signal-cyan">
             {bi("AI for Money Playbooks ↗", "AI 搞钱实战配方库 ↗", lang)}
